@@ -22,9 +22,10 @@ If you use [lazy.nvim](https://github.com/folke/lazy.nvim):
 
 ```lua
 {
-    'fuyu510/gitsigns-svncommand.nvim',
-    dependencies = { 'lewis6991/gitsigns.nvim' },
-    opts = {},
+	'fuyu510/gitsigns-svncommand.nvim',
+	event = { 'BufReadPre', 'BufNewFile' },
+	dependencies = { 'lewis6991/gitsigns.nvim' },
+	opts = {},
 }
 ```
 
